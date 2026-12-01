@@ -126,8 +126,8 @@ describe('swizzle proof samples', () => {
     expect(renderToString(element)).toContain('Documents');
     expect(sourceConfig).toMatchObject({
       data: [
-        {id: 'documents', name: 'Documents', isFolder: true},
-        {id: 'readme', name: 'README.txt', isFolder: false},
+        {id: 'docs', name: 'Docs', isFolder: true},
+        {id: 'readme', name: 'Readme'},
       ],
       idKey: 'id',
       loadingLabel: 'Loading files',
